@@ -1,0 +1,6 @@
+server_name,environment,status,cpu_count,memory_gb
+app-prod-01,prod,running,4,16
+app-prod-02,prod,stopped,4,16
+db-prod-01,prod,running,8,32
+app-dev-01,dev,running,2,8
+app-test-01,test,stopped,2,8
